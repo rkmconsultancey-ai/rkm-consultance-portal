@@ -1,4 +1,4 @@
 Project_ID,Project_Name,Phase,Task,Estimated_Kshs,Actual_Kshs,Variance_Kshs,Status
-RKM-PRJ-001,rkm-consultance-portal,Phase 1: Scaffolding,FHS Structure & Git Init,12000,12000,0,Completed
-RKM-PRJ-001,rkm-consultance-portal,Phase 2: Core Build,Primary Logic & Data Engine,30000,13000,17000,Planned
-RKM-PRJ-001,rkm-consultance-portal,Phase 3: UI & Audit,Frontend & ODP Audit Spec,18000,0,18000,Planned
+RKM-PRJ-PRT,rkm-consultance-portal,Phase 1: Scaffolding,FHS Tree & Executive Storefront Catalog Config,15000,15000,0,Completed
+RKM-PRJ-PRT,rkm-consultance-portal,Phase 2: Portal Backend,17-Port Live Probe, ERP KPIs & Client Intake API,37500,37500,0,Completed
+RKM-PRJ-PRT,rkm-consultance-portal,Phase 3: Storefront UI,Public Executive Portal & Lead Pipeline UI,22500,22500,0,Completed
